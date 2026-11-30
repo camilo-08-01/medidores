@@ -1,0 +1,26 @@
+<resources>
+    <!-- Textos por defecto (inglés). Android usa estos si el teléfono no está en español -->
+    <string name="app_name">Meters</string>
+
+    <!-- Pantalla de listado -->
+    <string name="list_title">Readings</string>
+    <string name="add_reading">Add reading</string>
+    <string name="empty_list">No readings yet</string>
+
+    <!-- Pantalla de formulario -->
+    <string name="form_title">Meter record</string>
+    <string name="label_meter_value">Meter</string>
+    <string name="label_date">Date</string>
+    <string name="label_meter_type">Meter of:</string>
+    <string name="button_register">Register reading</string>
+    <string name="back">Back</string>
+
+    <!-- Tipos de medidor -->
+    <string name="type_water">Water</string>
+    <string name="type_electricity">Electricity</string>
+    <string name="type_gas">Gas</string>
+
+    <!-- Mensajes de validación -->
+    <string name="error_value">Enter a valid number</string>
+    <string name="error_date">Use the format YYYY-MM-DD</string>
+</resources>
